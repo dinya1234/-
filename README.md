@@ -38,11 +38,9 @@ python -m http.server 8000
 
 ## Как выложить в интернет
 
-Самый простой вариант — GitHub Pages:
+Сайт опубликован через GitHub Pages: **https://dinya1234.github.io/Visit-card/** (оттуда автоматически открывается `main.html` через `index.html`).
 
-1. Создайте репозиторий на GitHub и загрузите все файлы этой папки в корень.
-2. Откройте **Settings → Pages**, выберите Branch: `main` и папку `/ (root)`.
-3. Сохраните. Через минуту сайт будет доступен по адресу `https://ваш-логин.github.io/имя-репозитория/main.html`.
+Репозиторий: `https://github.com/dinya1234/Visit-card.git`, ветка `main`. После изменений в папке нужно сделать `git add -A`, `git commit -m "…"` и `git push` — Pages пересоберёт сайт автоматически. Источник Pages: Branch `main`, папка `/ (root)`.
 
 Альтернатива: перетащите папку целиком в [Netlify Drop](https://app.netlify.com/drop) — сайт будет готов сразу.
 
