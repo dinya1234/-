@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title id="title">Заглушка: волнистый пейзаж</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#08080a"/><stop offset=".6" stop-color="#24131d"/><stop offset="1" stop-color="#ff3d8b" stop-opacity=".5"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff86bf"/><stop offset="1" stop-color="#ff3d8b"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="400" cy="560" r="120" fill="#fff" opacity=".9"/>
+  <path d="M0 700c160-110 280 110 420 0s240-90 380 10v290H0z" fill="url(#wave)" opacity=".9"/>
+  <path d="M0 800c160-100 300 90 440-10s230-70 360 20v190H0z" fill="#08080a" opacity=".55"/>
+  <path d="M0 900c180-80 280 60 430-20s240-40 370 30v90H0z" fill="#f6f6f7" opacity=".1"/>
+  <text x="40" y="955" fill="#f6f6f7" font-family="sans-serif" font-size="26" letter-spacing="4" opacity=".55">NATURE / 06</text>
+</svg>

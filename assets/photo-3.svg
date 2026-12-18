@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title id="title">Заглушка: горы и розовое небо</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff86bf"/><stop offset=".45" stop-color="#ff3d8b" stop-opacity=".45"/><stop offset="1" stop-color="#08080a"/></linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a1a25"/><stop offset="1" stop-color="#08080a"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="580" cy="230" r="85" fill="#fff" opacity=".85"/>
+  <path d="M0 760L240 420l160 210 130-170 270 300v240H0z" fill="url(#hill)"/>
+  <path d="M240 420l85 112-40 30-45-42-52 55z" fill="#fff" opacity=".82"/>
+  <path d="M530 460l70 78-45 22-25-24-33 36z" fill="#fff" opacity=".65"/>
+  <path d="M0 860l210-150 190 140 180-120 220 150v120H0z" fill="#08080a" opacity=".75"/>
+  <text x="40" y="950" fill="#f6f6f7" font-family="sans-serif" font-size="26" letter-spacing="4" opacity=".55">NATURE / 03</text>
+</svg>

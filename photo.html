@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Стрит-фотография: цвета, здания, городские кадры. Галерея, альбомы и ссылки на каналы.">
+  <meta name="theme-color" content="#08080a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Фотографии — моя визитка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="punk.css">
+  <link rel="stylesheet" href="photo.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-photo">
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="main.html" aria-label="На главную">
+        <span class="brand__mark">ВА</span>
+        <span>Диана<span class="brand__dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Основная навигация">
+        <a href="main.html">Главная</a>
+        <a href="programming.html">Программирование</a>
+        <a href="photo.html" aria-current="page">Фотографии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero hero--inner">
+      <div class="hero-decor" aria-hidden="true">
+        <div class="decor-chain decor-chain--left"></div>
+        <div class="decor-chain decor-chain--right"></div>
+        <span class="decor-star decor-star--1"></span>
+        <span class="decor-star decor-star--2 decor-star--white"></span>
+        <span class="decor-star decor-star--3"></span>
+        <span class="decor-star decor-star--4 decor-star--white"></span>
+        <span class="decor-star decor-star--5"></span>
+        <span class="decor-star decor-star--6 decor-star--white"></span>
+        <span class="decor-flower decor-flower--1"></span>
+        <span class="decor-flower decor-flower--2"></span>
+        <span class="decor-flower decor-flower--3"></span>
+        <span class="decor-flower decor-flower--4"></span>
+        <span class="decor-flower decor-flower--5"></span>
+      </div>
+      <div class="photo-floats" aria-hidden="true">
+        <!-- Ромашка -->
+        <div class="photo-floats__item photo-floats__flower photo-floats__flower--1" title="Ромашка">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.2"/><circle cx="18.5" cy="12" r="2.2"/><circle cx="12" cy="18.5" r="2.2"/><circle cx="5.5" cy="12" r="2.2"/><circle cx="16.2" cy="7.8" r="2.2"/><circle cx="16.2" cy="16.2" r="2.2"/><circle cx="7.8" cy="16.2" r="2.2"/><circle cx="7.8" cy="7.8" r="2.2"/><circle cx="12" cy="12" r="2.6"/></svg>
+        </div>
+        <!-- Роза (стилизованная) -->
+        <div class="photo-floats__item photo-floats__flower photo-floats__flower--2" title="Роза">
+          <svg viewBox="0 0 24 24"><path d="M12 20c-3-4-6-7-6-10a4 4 0 0 1 6-3.5A4 4 0 0 1 18 10c0 3-3 6-6 10z"/><path d="M12 7v13"/></svg>
+        </div>
+        <!-- Цветок -->
+        <div class="photo-floats__item photo-floats__flower photo-floats__flower--3" title="Цветок">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="2.4"/><circle cx="18" cy="12" r="2.4"/><circle cx="12" cy="18" r="2.4"/><circle cx="6" cy="12" r="2.4"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <!-- Маленькая ромашка -->
+        <div class="photo-floats__item photo-floats__flower photo-floats__flower--4" title="Ромашка">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.2"/><circle cx="18.5" cy="12" r="2.2"/><circle cx="12" cy="18.5" r="2.2"/><circle cx="5.5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.4"/></svg>
+        </div>
+        <!-- Городское здание на фоне -->
+        <div class="photo-floats__item photo-floats__building" title="Город">
+          <svg viewBox="0 0 400 320" preserveAspectRatio="xMinYMax meet"><path d="M20 320V120h70v200"/><path d="M110 320V60h90v260"/><path d="M220 320V140h60v180"/><path d="M300 320V40h80v280"/><path d="M40 150h12M40 190h12M40 230h12M40 270h12M135 100h14M135 150h14M135 200h14M135 250h14M240 170h10M240 210h10M240 250h10M325 80h14M325 130h14M325 180h14M325 230h14M325 280h14"/></svg>
+        </div>
+      </div>
+      <div class="container hero__grid">
+        <div class="reveal is-visible">
+          <span class="eyebrow">02 / направление</span>
+          <h1 class="hero__title">Стрит-<span class="text-pink">фото.</span></h1>
+          <p class="hero__lead">Стрит-фотограф-самоучка. Иногда снимаю репетиции и события, но в центре — улица и модели. Ниже галерея, альбомы и ссылки на мои площадки.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#gallery">В галерею <span class="btn__arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn--ghost" href="#links">Каналы и альбомы</a>
+          </div>
+          <div class="hero__chips">
+            <span class="tag tag--pink">Стрит</span>
+            <span class="tag">Модели</span>
+            <span class="tag">События</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal is-visible">
+          <div class="window">
+            <div class="window__bar">
+              <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
+              <span class="window__name">street_frames</span>
+            </div>
+            <div class="window__body">
+              <div class="preview-strip">
+                <img src="assets/photos/street-1.jpg" alt="Уличная фотография">
+                <img src="assets/photos/thematic-1.jpg" alt="Тематическая фотосессия">
+                <img src="assets/photos/countdown-1.jpg" alt="Съёмка репетиции COUNTDOWN">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Программирование <b>✦</b> Фотография <b>✦</b> Улица <b>✦</b> Модели <b>✦</b> Программирование <b>✦</b> Фотография <b>✦</b> Улица <b>✦</b> Модели <b>✦</b> </span>
+        <span>Программирование <b>✦</b> Фотография <b>✦</b> Улица <b>✦</b> Модели <b>✦</b> Программирование <b>✦</b> Фотография <b>✦</b> Улица <b>✦</b> Модели <b>✦</b> </span>
+      </div>
+    </div>
+
+    <section class="section section--tight" id="gallery">
+      <div class="container">
+        <span class="eyebrow reveal">галерея</span>
+        <h2 class="section-title reveal">Избранные кадры</h2>
+
+        <div class="filters reveal" role="group" aria-label="Фильтр фотографий">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter-btn" type="button" data-filter="city" aria-pressed="false">Улица</button>
+          <button class="filter-btn" type="button" data-filter="portrait" aria-pressed="false">Модели / портреты</button>
+          <button class="filter-btn" type="button" data-filter="nature" aria-pressed="false">События</button>
+        </div>
+
+        <div class="gallery">
+          <button class="gallery-item reveal" type="button" data-category="city" aria-label="Открыть фото: уличная фотография">
+            <img src="assets/photos/street-1.jpg" alt="Уличная фотография" loading="lazy">
+            <span class="gallery-item__frame" aria-hidden="true"></span>
+            <span class="gallery-item__caption">Улица · прогулка</span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-category="city" aria-label="Открыть фото: уличная фотография">
+            <img src="assets/photos/street-2.jpg" alt="Уличная фотография" loading="lazy">
+            <span class="gallery-item__frame" aria-hidden="true"></span>
+            <span class="gallery-item__caption">Улица · прогулка</span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-category="portrait" aria-label="Открыть фото: тематическая фотосессия">
+            <img src="assets/photos/thematic-1.jpg" alt="Тематическая фотосессия" loading="lazy">
+            <span class="gallery-item__frame" aria-hidden="true"></span>
+            <span class="gallery-item__caption">Тематическая фотосессия</span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-category="portrait" aria-label="Открыть фото: личная фотосессия">
+            <img src="assets/photos/personal-1.jpg" alt="Личная фотосессия" loading="lazy">
+            <span class="gallery-item__frame" aria-hidden="true"></span>
+            <span class="gallery-item__caption">Личная фотосессия</span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-category="nature" aria-label="Открыть фото: репетиция COUNTDOWN">
+            <img src="assets/photos/countdown-1.jpg" alt="Съёмка репетиции COUNTDOWN" loading="lazy">
+            <span class="gallery-item__frame" aria-hidden="true"></span>
+            <span class="gallery-item__caption">Репетиция COUNTDOWN</span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-category="nature" aria-label="Открыть фото: репетиция COUNTDOWN">
+            <img src="assets/photos/countdown-2.jpg" alt="Съёмка репетиции COUNTDOWN" loading="lazy">
+            <span class="gallery-item__frame" aria-hidden="true"></span>
+            <span class="gallery-item__caption">Репетиция COUNTDOWN</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container grid grid--2">
+        <div class="reveal">
+          <span class="eyebrow">что снимаю</span>
+          <h2 class="section-title">Несколько форматов</h2>
+          <p class="section-lead">Стрит, люди, детали и живые события — снимаю то, что цепляет взглядом и настроением.</p>
+          <a class="btn btn--primary" href="#contacts">Написать мне <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="feature-list reveal">
+          <li><strong>Улица.</strong> Город, свет, цвета и случайные моменты, которые хочется поймать в движении.</li>
+          <li><strong>Модели.</strong> Портреты и тематические съёмки — характер, атмосфера и идея в кадре.</li>
+          <li><strong>События.</strong> Репетиции и живые моменты — атмосферно и по-настоящему.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="links">
+      <div class="container">
+        <span class="eyebrow reveal">ссылки</span>
+        <h2 class="section-title reveal">Каналы и альбомы</h2>
+        <p class="section-lead reveal">Смотрите полный архив в Telegram и VK. Ниже — подборки с отдельными съёмками.</p>
+
+        <div class="photo-links reveal">
+          <a class="photo-link" href="https://t.me/dead_cherry_dead_cherry" target="_blank" rel="noopener noreferrer">Telegram-канал с фотками ↗</a>
+          <a class="photo-link" href="https://vk.ru/apsodnejociwosjch" target="_blank" rel="noopener noreferrer">ВКонтакте ↗</a>
+        </div>
+
+        <div class="photo-albums reveal">
+          <a class="photo-album photo-album--link" href="https://drive.google.com/drive/folders/1juCEoLEsJLXXVlmZzMOhoDAAr3Qps3Rv?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <h3>Репетиция группы COUNTDOWN</h3>
+            <p>Съёмка репетиции — живые кадры и атмосфера. Открыть папку ↗</p>
+          </a>
+          <a class="photo-album photo-album--link" href="https://drive.google.com/drive/folders/1g7XSf-4G-a3eZsWFcnN9RaKF4Pg0UKGs?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <h3>Тематическая фотосессия</h3>
+            <p>«Он страдает от реальности.» Атмосферная история в кадрах. Открыть папку ↗</p>
+          </a>
+          <a class="photo-album photo-album--link" href="https://drive.google.com/drive/folders/19ipf_1zkU-pa00IyuxCJjS_16RwTbtRk?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <h3>Личная фотосессия</h3>
+            <p>Персональная съёмка. Открыть папку ↗</p>
+          </a>
+          <a class="photo-album photo-album--link" href="https://drive.google.com/drive/folders/18M5IcCr5pbVBkR3cnAZtIJIgRRmp-mZC?usp=sharing" target="_blank" rel="noopener noreferrer">
+            <h3>Уличная прогулка</h3>
+            <p>Вышла погулять без моделей и снимала улицу — случайные городские моменты. Открыть папку ↗</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Полноэкранный просмотр фотографий -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true">
+    <div class="lightbox__inner">
+      <button class="lightbox__close" type="button" aria-label="Закрыть просмотр">×</button>
+      <button class="lightbox__btn lightbox__btn--prev" type="button" aria-label="Предыдущая фотография">‹</button>
+      <img class="lightbox__img" src="" alt="">
+      <button class="lightbox__btn lightbox__btn--next" type="button" aria-label="Следующая фотография">›</button>
+      <p class="lightbox__caption"></p>
+      <span class="lightbox__counter"></span>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="contacts">
+    <div class="photo-foot-flower" aria-hidden="true"></div>
+    <div class="container footer__inner">
+      <span class="footer__note">© <span data-year>2026</span> сделано с любовью</span>
+      <div class="footer__links">
+        <a href="mailto:volohovadiana685@gmail.com">Email</a>
+        <a href="https://t.me/volohova_dead_cherry" target="_blank" rel="noopener noreferrer">@volohova_dead_cherry</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="punk.js" defer></script>
+  <script src="photo.js" defer></script>
+</body>
+</html>

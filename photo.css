@@ -1,0 +1,196 @@
+/* ============================================================
+   СТРАНИЦА ФОТОГРАФИЙ — стрит/город/цвета
+   ============================================================ */
+
+.page-photo {
+  --photo-accent: #ffb86b;
+  --photo-cyan: #4de3ff;
+}
+
+.page-photo::before {
+  background:
+    radial-gradient(480px 360px at 85% 12%, rgba(255, 184, 107, 0.12), transparent 70%),
+    radial-gradient(500px 340px at 10% 70%, rgba(77, 227, 255, 0.08), transparent 70%);
+}
+
+.page-photo .hero__title .text-pink {
+  background: linear-gradient(90deg, var(--photo-accent), #fff, var(--photo-cyan));
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: photo-shift 8s linear infinite;
+}
+@keyframes photo-shift { to { background-position: -220% 0; } }
+
+.page-photo .gallery-item { border-color: rgba(255, 184, 107, 0.2); aspect-ratio: 3 / 2; }
+.page-photo .gallery-item:hover { border-color: var(--photo-accent); box-shadow: 6px 6px 0 rgba(77, 227, 255, 0.35); }
+
+/* Цветочная рамка появляется на фото при наведении */
+.gallery-item__frame {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: url("assets/photos/decor/ramka.webp") center / 100% 100% no-repeat;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 0.3s ease, transform 0.45s ease;
+  pointer-events: none;
+}
+.gallery-item:hover .gallery-item__frame,
+.gallery-item:focus-visible .gallery-item__frame { opacity: 1; transform: scale(1); }
+.page-photo .gallery-item__caption { z-index: 3; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8); }
+
+.photo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+.photo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 184, 107, 0.45);
+  border-radius: 10px;
+  color: #ffe9d6;
+  font-weight: 600;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.photo-link:hover { border-color: var(--photo-accent); transform: translateY(-2px); }
+
+.photo-albums { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+.photo-album {
+  display: block;
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+}
+.photo-album--link { transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
+.photo-album--link:hover { border-color: var(--photo-accent); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
+.photo-album h3 { margin-bottom: 8px; font-size: 20px; }
+.photo-album p { color: var(--muted); margin: 0; font-size: 14px; }
+
+/* Фоновые цветы: несколько крупных копий, приглушённых и полупрозрачных */
+.decor-flower {
+  --fs: 220px;
+  --fo: 0.14;
+  --fr: 0deg;
+  --fd: 0s;
+  position: absolute;
+  width: var(--fs);
+  height: var(--fs);
+  background: url("assets/photos/decor/fon.webp") center / contain no-repeat;
+  opacity: var(--fo);
+  filter: brightness(0.55) saturate(0.75);
+  animation: photo-decor-flower 12s ease-in-out var(--fd) infinite;
+  will-change: transform;
+}
+.decor-flower--1 { left: 1%; top: 4%; --fs: 300px; --fo: 0.12; --fr: -16deg; --fd: -1s; }
+.decor-flower--2 { right: 4%; top: 10%; --fs: 240px; --fo: 0.1; --fr: 22deg; --fd: -4s; }
+.decor-flower--3 { left: 18%; bottom: -14%; --fs: 360px; --fo: 0.08; --fr: -34deg; --fd: -7s; }
+.decor-flower--4 { right: 18%; bottom: -8%; --fs: 220px; --fo: 0.11; --fr: 12deg; --fd: -9s; }
+.decor-flower--5 { left: 46%; top: -12%; --fs: 180px; --fo: 0.09; --fr: 40deg; --fd: -3s; }
+@keyframes photo-decor-flower {
+  0%, 100% { transform: rotate(var(--fr)) translateY(0); }
+  50% { transform: rotate(var(--fr)) translateY(-12px); }
+}
+
+/* Плавающие декоративные объекты: цветы + городское здание */
+.photo-floats {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.hero--inner .photo-floats { z-index: 0; }
+.photo-floats__item {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  color: #ffe9d6;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+.photo-floats__item svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Цветочки */
+.photo-floats__flower {
+  width: 52px;
+  height: 52px;
+  border: 1px solid rgba(255, 184, 107, 0.45);
+  border-radius: 50%;
+  background: rgba(20, 20, 24, 0.55);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  animation: photo-float 5.5s ease-in-out infinite;
+}
+.photo-floats__flower svg { width: 28px; height: 28px; }
+.photo-floats__flower--1 { left: 5%; top: 16%; animation-delay: 0s; color: #ffb86b; }
+.photo-floats__flower--2 { left: 14%; top: 62%; animation-delay: -1.8s; color: #ff86bf; }
+.photo-floats__flower--3 { right: 6%; top: 58%; animation-delay: -3.2s; color: #ffd7a8; }
+.photo-floats__flower--4 { left: 42%; top: 8%; width: 40px; height: 40px; animation-delay: -4.5s; color: #ffb86b; opacity: 0.85; }
+.photo-floats__flower--4 svg { width: 22px; height: 22px; }
+.photo-floats__flower:hover,
+.photo-floats__flower.is-hovered {
+  transform: translateY(-6px) scale(1.15) rotate(-6deg);
+  filter: drop-shadow(0 10px 18px rgba(255, 184, 107, 0.4));
+  animation-play-state: paused;
+}
+
+/* Городское здание на фоне */
+.photo-floats__building {
+  right: -2%;
+  bottom: -6%;
+  width: min(38vw, 360px);
+  height: auto;
+  color: rgba(255, 184, 107, 0.22);
+  animation: photo-building-drift 10s ease-in-out infinite;
+}
+.photo-floats__building svg { width: 100%; height: auto; stroke-width: 1.2; }
+.photo-floats__building:hover,
+.photo-floats__building.is-hovered {
+  color: rgba(255, 184, 107, 0.45);
+  transform: translateY(-4px);
+}
+
+@keyframes photo-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+@keyframes photo-building-drift {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Крупный цветок в самом низу страницы */
+.page-photo .site-footer { position: relative; overflow: hidden; }
+.page-photo .footer__inner { position: relative; z-index: 1; }
+.photo-foot-flower {
+  position: absolute;
+  left: 50%;
+  bottom: -130px;
+  width: 360px;
+  height: 360px;
+  transform: translateX(-50%) rotate(-12deg);
+  background: url("assets/photos/decor/foot.webp") center / contain no-repeat;
+  opacity: 0.22;
+  filter: brightness(0.7) saturate(0.8);
+  pointer-events: none;
+}
+
+@media (max-width: 820px) {
+  .photo-floats { display: none; }
+  .photo-albums { grid-template-columns: 1fr; }
+  .decor-flower { width: 160px; height: 160px; opacity: 0.08; }
+  .photo-foot-flower { width: 260px; height: 260px; bottom: -110px; opacity: 0.16; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-photo .hero__title .text-pink { animation: none !important; }
+  .photo-floats__item { animation: none !important; }
+  .decor-flower { animation: none !important; }
+}

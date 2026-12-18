@@ -1,0 +1,5 @@
+# Исходные тяжёлые PNG не нужны сайту: используются лёгкие WebP-копии
+# из assets/photos/decor/
+assets/photos/fon.png
+assets/photos/foot.png
+assets/photos/ramka.png

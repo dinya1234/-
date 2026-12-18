@@ -1,0 +1,301 @@
+/* ============================================================
+   СТРАНИЦА ПРОГРАММИРОВАНИЯ — пиксельно-терминальная тема
+   Подключается после style.css + punk.css
+   ============================================================ */
+
+.page-programming {
+  --dev-bg: #06080a;
+  --dev-panel: #0b1016;
+  --dev-line: rgba(120, 255, 190, 0.2);
+  --dev-green: #6affb8;
+  --dev-cyan: #4de3ff;
+  --dev-amber: #ffd166;
+}
+
+.page-programming::before {
+  background:
+    radial-gradient(520px 340px at 90% 10%, rgba(77, 227, 255, 0.12), transparent 70%),
+    radial-gradient(460px 300px at 10% 70%, rgba(106, 255, 184, 0.08), transparent 70%);
+}
+
+/* Шрифты для страницы */
+.page-programming,
+.page-programming .section-title,
+.page-programming .hero__title,
+.page-programming .dir-card__title,
+.page-programming .project-card__title {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.page-programming .hero__title--dev,
+.page-programming .section-title--dev {
+  font-family: "Press Start 2P", "VT323", ui-monospace, monospace;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.page-programming .hero__title--dev {
+  font-size: clamp(22px, 4.4vw, 52px);
+}
+
+.page-programming .section-title--dev {
+  font-size: clamp(16px, 2.8vw, 30px);
+}
+
+/* Eyebrow в дев-стиле */
+.eyebrow--dev {
+  color: var(--dev-green);
+  letter-spacing: 0.12em;
+}
+.eyebrow--dev::before { background: var(--dev-green); }
+
+/* Hero декоративные пиксели */
+.hero--dev { position: relative; overflow: hidden; }
+.hero-decor--dev {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero--dev > .container { position: relative; z-index: 1; }
+
+.dev-scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 4px);
+  opacity: 0.55;
+}
+
+.dev-pixel {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--dev-green);
+  box-shadow: 0 0 0 2px rgba(106, 255, 184, 0.2);
+  animation: dev-pixel-float 8s ease-in-out infinite;
+}
+.dev-pixel--1 { left: 6%; top: 18%; background: var(--dev-cyan); animation-delay: 0s; }
+.dev-pixel--2 { left: 18%; top: 68%; background: var(--pink); animation-delay: -1.5s; }
+.dev-pixel--3 { right: 10%; top: 14%; background: var(--dev-green); animation-delay: -3s; }
+.dev-pixel--4 { right: 22%; top: 72%; background: var(--dev-amber); animation-delay: -2s; }
+.dev-pixel--5 { left: 44%; top: 8%; width: 10px; height: 10px; background: var(--dev-cyan); animation-delay: -4s; }
+.dev-pixel--6 { right: 6%; top: 44%; width: 18px; height: 18px; background: var(--dev-green); animation-delay: -1s; }
+
+@keyframes dev-pixel-float {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); opacity: 0.6; }
+  50% { transform: translate(6px, -12px) rotate(90deg); opacity: 1; }
+}
+
+/* Консоль-окно */
+.dev-console {
+  border: 2px solid var(--dev-line);
+  border-radius: 6px;
+  background: var(--dev-panel);
+  box-shadow: 8px 8px 0 rgba(77, 227, 255, 0.2);
+  overflow: hidden;
+}
+.dev-console__bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-bottom: 2px solid var(--dev-line);
+  background: rgba(77, 227, 255, 0.06);
+}
+.dev-console__dot {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--dev-green);
+  background: transparent;
+}
+.dev-console__dot:first-child { background: var(--pink); border-color: var(--pink); }
+.dev-console__title {
+  margin-left: 10px;
+  color: var(--dev-green);
+  font-family: "Press Start 2P", monospace;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+}
+.dev-console__body { padding: 18px 18px 20px; }
+.dev-console__code {
+  margin: 0 0 18px;
+  padding: 0;
+  overflow-x: auto;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #d7ffe9;
+}
+.dev-c-key { color: var(--dev-cyan); }
+.dev-c-type { color: var(--dev-amber); }
+.dev-c-str { color: #ff86bf; }
+.dev-c-num { color: #ffffff; }
+.dev-c-com { color: #5a7a6a; }
+
+/* HUD панели */
+.dev-console__hud { display: grid; gap: 10px; }
+.dev-hud-row {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  font-family: "Press Start 2P", monospace;
+  font-size: 9px;
+  color: var(--dev-green);
+}
+.dev-hud-bar {
+  display: block;
+  height: 14px;
+  border: 2px solid var(--dev-line);
+  background: rgba(0, 0, 0, 0.5);
+}
+.dev-hud-bar i {
+  display: block;
+  height: 100%;
+  background: var(--dev-green);
+}
+.dev-hud-bar--xp i { background: var(--dev-cyan); }
+.dev-hud-text { color: #c7ffe4; font-family: "JetBrains Mono", monospace; font-size: 12px; }
+
+/* Бегущая строка dev */
+.dev-marquee {
+  overflow: hidden;
+  border-top: 2px solid var(--dev-line);
+  border-bottom: 2px solid var(--dev-line);
+  background: rgba(77, 227, 255, 0.04);
+}
+.dev-marquee__track {
+  display: flex;
+  width: max-content;
+  animation: dev-marquee 18s linear infinite;
+}
+.dev-marquee__track span {
+  flex: none;
+  padding: 12px 0;
+  color: var(--dev-green);
+  font-family: "Press Start 2P", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.dev-marquee__track b { color: var(--dev-cyan); padding: 0 14px; }
+@keyframes dev-marquee { to { transform: translateX(-50%); } }
+
+/* Карточки dev */
+.dev-card {
+  border-color: rgba(106, 255, 184, 0.22);
+  box-shadow: 6px 6px 0 rgba(77, 227, 255, 0.18);
+}
+.dev-card:hover {
+  border-color: var(--dev-green);
+  box-shadow: 8px 8px 0 rgba(106, 255, 184, 0.35);
+}
+.dev-card::after { background: repeating-linear-gradient(45deg, var(--dev-green) 0 6px, #000 6px 12px); }
+
+.tag--pixel {
+  border-radius: 0;
+  border: 1px solid var(--dev-line);
+  font-family: "Press Start 2P", monospace;
+  font-size: 8px;
+  padding: 6px 8px;
+  letter-spacing: 0.04em;
+}
+
+/* GitHub блок */
+.dev-link { color: var(--dev-cyan); text-decoration: underline; text-underline-offset: 4px; }
+.dev-github-panel {
+  padding: 22px;
+  border: 2px solid var(--dev-line);
+  border-radius: 6px;
+  background: #040608;
+  box-shadow: 6px 6px 0 rgba(106, 255, 184, 0.15);
+  font-family: "JetBrains Mono", monospace;
+}
+.dev-github-panel__title { color: var(--dev-green); margin-bottom: 14px; font-weight: 700; }
+.dev-github-panel__line { margin: 0 0 10px; color: #cfeee0; }
+.dev-github-panel__hint { margin: 16px 0 0; color: var(--muted); font-size: 12px; }
+
+/* Хакатоны */
+.dev-hackathon-list { display: grid; gap: 16px; margin-bottom: 26px; }
+.dev-hackathon {
+  padding: 22px;
+  border: 2px dashed rgba(106, 255, 184, 0.35);
+  border-radius: 6px;
+  background: rgba(11, 16, 22, 0.7);
+}
+.dev-hackathon__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.dev-hackathon__badge {
+  font-family: "Press Start 2P", monospace;
+  font-size: 9px;
+  color: #000;
+  background: var(--dev-amber);
+  padding: 6px 10px;
+}
+.dev-hackathon__date { color: var(--muted); font-size: 12px; }
+.dev-hackathon__title { margin-bottom: 8px; font-size: 20px; }
+
+/* Фото с хакатонов */
+.dev-photo-placeholder {
+  padding: 24px;
+  border: 2px solid var(--dev-line);
+  border-radius: 6px;
+  background: linear-gradient(180deg, rgba(77, 227, 255, 0.04), transparent);
+}
+.dev-photo-placeholder__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.dev-photo-placeholder__label {
+  font-family: "Press Start 2P", monospace;
+  font-size: 11px;
+  color: var(--dev-cyan);
+}
+.dev-photo-placeholder__tag {
+  font-family: "Press Start 2P", monospace;
+  font-size: 9px;
+  color: var(--pink);
+  border: 1px solid var(--pink);
+  padding: 4px 8px;
+}
+.dev-photo-placeholder__text { color: var(--muted); margin-bottom: 18px; }
+.dev-photo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.dev-photo-slot {
+  aspect-ratio: 4 / 3;
+  border: 2px solid rgba(77, 227, 255, 0.35);
+  border-radius: 4px;
+}
+.dev-photo-slot:hover,
+.dev-photo-slot:focus-visible { border-color: var(--pink); }
+.dev-photo-slot .gallery-item__caption {
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+}
+.dev-hackathon .dev-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--dev-cyan);
+  font-size: 13px;
+}
+.dev-card--cta { border-style: solid; }
+
+@media (max-width: 820px) {
+  .page-programming .hero__title--dev { font-size: clamp(18px, 5vw, 28px); }
+  .dev-photo-grid { grid-template-columns: 1fr; }
+  .dev-github-row { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dev-marquee__track, .dev-pixel { animation: none !important; }
+}

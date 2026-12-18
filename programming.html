@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Программирование: обучение Java-разработке, навыки, проекты на GitHub и хакатоны.">
+  <meta name="theme-color" content="#08080a">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Программирование — моя визитка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="punk.css">
+  <link rel="stylesheet" href="programming.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-programming">
+  <a class="skip-link" href="#content">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="main.html" aria-label="На главную">
+        <span class="brand__mark">ВА</span>
+        <span>Диана<span class="brand__dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Основная навигация">
+        <a href="main.html">Главная</a>
+        <a href="programming.html" aria-current="page">Программирование</a>
+        <a href="photo.html">Фотографии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero hero--inner hero--dev">
+      <div class="hero-decor hero-decor--dev" aria-hidden="true">
+        <span class="dev-pixel dev-pixel--1"></span>
+        <span class="dev-pixel dev-pixel--2"></span>
+        <span class="dev-pixel dev-pixel--3"></span>
+        <span class="dev-pixel dev-pixel--4"></span>
+        <span class="dev-pixel dev-pixel--5"></span>
+        <span class="dev-pixel dev-pixel--6"></span>
+        <span class="dev-scanlines"></span>
+      </div>
+      <div class="container hero__grid">
+        <div class="reveal is-visible">
+          <span class="eyebrow eyebrow--dev">LEVEL 01 / JAVA DEV (STUDENT)</span>
+          <h1 class="hero__title hero__title--dev">Код как<br><span class="text-pink">квест.</span></h1>
+          <p class="hero__lead">Учусь на Java-разработчика: разбираю основы, практикуюсь в проектах и участвую в хакатонах. Люблю, когда задача превращается в понятный алгоритм и рабочее решение.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://github.com/dinya1234" target="_blank" rel="noopener noreferrer">GitHub: dinya1234 <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn--ghost" href="#hackathons">Хакатоны <span class="btn__arrow" aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero__chips">
+            <span class="tag tag--pink">Java</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">C#</span>
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">React</span>
+            <span class="tag">Python / JS</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal is-visible">
+          <div class="dev-console" aria-hidden="true">
+            <div class="dev-console__bar">
+              <span class="dev-console__dot"></span><span class="dev-console__dot"></span><span class="dev-console__dot"></span>
+              <span class="dev-console__title">player_stats.java</span>
+            </div>
+            <div class="dev-console__body">
+              <pre class="dev-console__code"><code><span class="dev-c-key">class</span> <span class="dev-c-type">Player</span> {
+  <span class="dev-c-type">String</span> role = <span class="dev-c-str">"Java Developer (in progress)"</span>;
+  <span class="dev-c-type">String</span>[] skills = {<span class="dev-c-str">"Java"</span>, <span class="dev-c-str">"Spring Boot"</span>, <span class="dev-c-str">"C#"</span>, <span class="dev-c-str">"HTML"</span>, <span class="dev-c-str">"React"</span>, <span class="dev-c-str">"Python"</span>, <span class="dev-c-str">"JS"</span>, <span class="dev-c-str">"CSS"</span>};
+  <span class="dev-c-type">int</span> xp = <span class="dev-c-num">0</span>;
+
+  <span class="dev-c-key">void</span> levelUp() {
+    xp += <span class="dev-c-num">100</span>; <span class="dev-c-com">// хакатоны, практики, проекты</span>
+  }
+}</code></pre>
+              <div class="dev-console__hud">
+                <div class="dev-hud-row"><span>HP</span><span class="dev-hud-bar"><i style="width:72%"></i></span><span>72</span></div>
+                <div class="dev-hud-row"><span>XP</span><span class="dev-hud-bar dev-hud-bar--xp"><i style="width:45%"></i></span><span>45%</span></div>
+                <div class="dev-hud-row"><span>QUEST</span><span class="dev-hud-text">build + ship</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dev-marquee" aria-hidden="true">
+      <div class="dev-marquee__track">
+        <span>JAVA <b>•</b> SPRING BOOT <b>•</b> C# <b>•</b> PYTHON <b>•</b> REACT <b>•</b> SQL <b>•</b> HACKATHONS <b>•</b> GITHUB <b>•</b> JAVA <b>•</b> SPRING BOOT <b>•</b> C# <b>•</b> PYTHON <b>•</b> REACT <b>•</b> SQL <b>•</b> HACKATHONS <b>•</b> GITHUB <b>•</b> </span>
+        <span>JAVA <b>•</b> SPRING BOOT <b>•</b> C# <b>•</b> PYTHON <b>•</b> REACT <b>•</b> SQL <b>•</b> HACKATHONS <b>•</b> GITHUB <b>•</b> JAVA <b>•</b> SPRING BOOT <b>•</b> C# <b>•</b> PYTHON <b>•</b> REACT <b>•</b> SQL <b>•</b> HACKATHONS <b>•</b> GITHUB <b>•</b> </span>
+      </div>
+    </div>
+
+    <section class="section section--tight" id="skills">
+      <div class="container">
+        <span class="eyebrow eyebrow--dev reveal">SKILLS / LOADOUT</span>
+        <h2 class="section-title section-title--dev reveal">Что в инвентаре</h2>
+        <p class="section-lead reveal">Стек, с которым работаю и который активно прокачиваю: Java, Spring Boot, C#, Python и веб-технологии.</p>
+
+        <div class="grid grid--3 dev-grid">
+          <div class="card dev-card reveal">
+            <h3>Языки и бэкенд</h3>
+            <p class="text-muted">Java и Spring Boot как основной путь, плюс C# и Python в учебных задачах.</p>
+            <div class="hero__chips">
+              <span class="tag tag--pixel">Java</span><span class="tag tag--pixel">Spring Boot</span><span class="tag tag--pixel">C#</span><span class="tag tag--pixel">Python</span>
+            </div>
+          </div>
+          <div class="card dev-card reveal">
+            <h3>ООП и фронтенд</h3>
+            <p class="text-muted">Классы, наследование, интерфейсы и понимание структуры кода + вёрстка и React.</p>
+            <div class="hero__chips">
+              <span class="tag tag--pixel">OOP</span><span class="tag tag--pixel">HTML</span><span class="tag tag--pixel">CSS</span><span class="tag tag--pixel">React</span>
+            </div>
+          </div>
+          <div class="card dev-card reveal">
+            <h3>Данные и инструменты</h3>
+            <p class="text-muted">Работа с данными, SQL и контроль версий в учебных и командных задачах.</p>
+            <div class="hero__chips">
+              <span class="tag tag--pixel">JS</span><span class="tag tag--pixel">SQL</span><span class="tag tag--pixel">Git</span><span class="tag tag--pixel">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="github">
+      <div class="container grid grid--2 dev-github-row">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--dev">GITHUB</span>
+          <h2 class="section-title section-title--dev">Мои репозитории</h2>
+          <p class="section-lead">Профиль: <a class="dev-link" href="https://github.com/dinya1234" target="_blank" rel="noopener noreferrer">github.com/dinya1234</a>. Здесь буду добавлять проекты, которыми горжусь — от учебных до хакатонных.</p>
+          <a class="btn btn--primary" href="https://github.com/dinya1234" target="_blank" rel="noopener noreferrer">Открыть GitHub <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="dev-github-panel reveal" aria-hidden="true">
+          <div class="dev-github-panel__title">> git status</div>
+          <p class="dev-github-panel__line">On branch <span class="dev-c-str">main</span></p>
+          <p class="dev-github-panel__line">Repos: <span class="dev-c-num">GNG, tyzhprogramist</span></p>
+          <p class="dev-github-panel__line">Hackathon: <span class="dev-c-str">Sber_backend @Alowe17</span></p>
+          <p class="dev-github-panel__hint">Основные проекты и репозиторий с хакатона также собраны ниже на странице.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="projects">
+      <div class="container">
+        <span class="eyebrow eyebrow--dev reveal">PROJECTS / QUEST LOG</span>
+        <h2 class="section-title section-title--dev reveal">Проекты, которыми горжусь</h2>
+        <p class="section-lead reveal">Два проекта, в которые вложилась: pet-проект и учебный сайт магазина комплектующих для ПК. Оба лежат на GitHub.</p>
+
+        <div class="grid grid--2">
+          <article class="card dev-card project-card reveal">
+            <div class="project-card__meta"><span>QUEST 01</span><span>Pet project</span></div>
+            <h3 class="project-card__title">GNG</h3>
+            <p class="project-card__text">Корпоративный мессенджер и рабочая платформа: мобильное приложение (Android / Kotlin) с бэкендом на Java (Spring Boot). В одном месте — чаты, профиль, инструменты по ролям и управление командой.</p>
+            <div class="project-card__tags"><span class="tag tag--pixel">Android / Kotlin</span><span class="tag tag--pixel">Java / Spring Boot</span><span class="tag tag--pixel">Teamwork</span></div>
+            <a class="project-card__link" href="https://github.com/dinya1234/GNG" target="_blank" rel="noopener noreferrer">Смотреть на GitHub →</a>
+          </article>
+
+          <article class="card dev-card project-card reveal">
+            <div class="project-card__meta"><span>QUEST 02</span><span>Учебный</span></div>
+            <h3 class="project-card__title">tyzhprogramist</h3>
+            <p class="project-card__text">Учебный проект: сайт с продажей комплектующих для ПК. Потренировалась на каталоге, карточках товаров и структуре интерфейса магазина.</p>
+            <div class="project-card__tags"><span class="tag tag--pixel">Web</span><span class="tag tag--pixel">Магазин</span></div>
+            <a class="project-card__link" href="https://github.com/dinya1234/tyzhprogramist" target="_blank" rel="noopener noreferrer">Смотреть на GitHub →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="hackathons">
+      <div class="container">
+        <span class="eyebrow eyebrow--dev reveal">HACKATHONS / BOSS FIGHTS</span>
+        <h2 class="section-title section-title--dev reveal">Опыт в хакатонах</h2>
+        <p class="section-lead reveal">Весна 2026, ДГТУ: проект на хакатоне Sber_backend, где я была тимлидом. Ниже — команда и кадры с места событий.</p>
+
+        <div class="dev-hackathon-list">
+          <article class="dev-hackathon reveal">
+            <div class="dev-hackathon__head">
+              <span class="dev-hackathon__badge">HACKATHON</span>
+              <span class="dev-hackathon__date">Весна 2026 · ДГТУ</span>
+            </div>
+            <h3 class="dev-hackathon__title">Sber_backend</h3>
+            <p class="text-muted">Проект на хакатоне в ДГТУ. Приложила руку как тимлид: помогала команде держаться задачи и двигаться вместе. В итоге заняли 2-е место — без приза, но с ценным опытом.</p>
+            <a class="dev-link" href="https://github.com/Alowe17/Sber_backend" target="_blank" rel="noopener noreferrer">Репозиторий проекта на GitHub ↗</a>
+          </article>
+        </div>
+
+        <div class="dev-photo-placeholder reveal" aria-labelledby="hackathon-photos-title">
+          <div class="dev-photo-placeholder__head">
+            <span class="dev-photo-placeholder__label" id="hackathon-photos-title">ФОТО С ХАКАТОНА</span>
+            <span class="dev-photo-placeholder__tag">ДГТУ · 2026</span>
+          </div>
+          <p class="dev-photo-placeholder__text">Кадры с хакатона Sber_backend: команда, процесс и атмосфера. Нажмите на фото, чтобы открыть его на весь экран.</p>
+          <div class="dev-photo-grid">
+            <button class="gallery-item dev-photo-slot reveal" type="button" data-category="hackathon" aria-label="Открыть фото с хакатона">
+              <img src="assets/hackathons/hackathon-1.jpg" alt="Фото с хакатона Sber_backend в ДГТУ">
+              <span class="gallery-item__caption">Хакатон · ДГТУ · 1</span>
+            </button>
+            <button class="gallery-item dev-photo-slot reveal" type="button" data-category="hackathon" aria-label="Открыть фото с хакатона">
+              <img src="assets/hackathons/hackathon-2.jpg" alt="Фото с хакатона Sber_backend в ДГТУ">
+              <span class="gallery-item__caption">Хакатон · ДГТУ · 2</span>
+            </button>
+            <button class="gallery-item dev-photo-slot reveal" type="button" data-category="hackathon" aria-label="Открыть фото с хакатона">
+              <img src="assets/hackathons/hackathon-3.jpg" alt="Фото с хакатона Sber_backend в ДГТУ">
+              <span class="gallery-item__caption">Хакатон · ДГТУ · 3</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container card dev-card dev-card--cta reveal u-center">
+        <span class="eyebrow eyebrow--dev eyebrow--center">NEXT LEVEL</span>
+        <h2 class="section-title section-title--dev">Хотите посмотреть код?</h2>
+        <p class="section-lead section-lead--center">Профиль GitHub — главная точка входа в проекты. Там же буду выкладывать новые работы.</p>
+        <div class="btn-row btn-row--center">
+          <a class="btn btn--primary" href="https://github.com/dinya1234" target="_blank" rel="noopener noreferrer">github.com/dinya1234 <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Полноэкранный просмотр фотографий с хакатона -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true">
+    <div class="lightbox__inner">
+      <button class="lightbox__close" type="button" aria-label="Закрыть просмотр">×</button>
+      <button class="lightbox__btn lightbox__btn--prev" type="button" aria-label="Предыдущая фотография">‹</button>
+      <img class="lightbox__img" src="" alt="">
+      <button class="lightbox__btn lightbox__btn--next" type="button" aria-label="Следующая фотография">›</button>
+      <p class="lightbox__caption"></p>
+      <span class="lightbox__counter"></span>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer__inner">
+      <span class="footer__note">© <span data-year>2026</span> сделано с любовью</span>
+      <div class="footer__links">
+        <a href="https://github.com/dinya1234" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:volohovadiana685@gmail.com">volohovadiana685@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script src="punk.js" defer></script>
+  <script src="programming.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+/* ============================================================
+   ТЕМА: ПРОГРАММИРОВАНИЕ (игровой / неон / терминал-подобный)
+   Подключается после punk.css на странице programming.html
+   ============================================================ */
+
+body.page-prog {
+  background:
+    radial-gradient(900px 500px at 10% 0%, rgba(0, 255, 200, 0.08), transparent 55%),
+    radial-gradient(700px 400px at 100% 80%, rgba(255, 61, 139, 0.10), transparent 55%),
+    repeating-linear-gradient(0deg, rgba(0, 255, 200, 0.02) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(90deg, rgba(0, 255, 200, 0.02) 0 1px, transparent 1px 26px),
+    var(--bg);
+}
+
+body.page-prog::before {
+  background:
+    radial-gradient(600px 420px at 88% 8%, rgba(0, 255, 200, 0.10), transparent 70%),
+    radial-gradient(500px 380px at 8% 62%, rgba(255, 61, 139, 0.08), transparent 70%);
+}
+
+/* CRT-сканлайны (лёгкие) */
+body.page-prog::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 85;
+  pointer-events: none;
+  opacity: 0.12;
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0.35) 0 2px, transparent 2px 4px);
+}
+
+body.page-prog .hero__title,
+body.page-prog .section-title {
+  font-family: "Courier New", Consolas, monospace;
+  text-transform: none;
+  letter-spacing: -0.05em;
+  transform: none;
+}
+
+body.page-prog .eyebrow { color: #7dffe8; }
+body.page-prog .eyebrow::before { background: #7dffe8; }
+
+body.page-prog .brand__mark {
+  background: #00ffc8;
+  color: #050506;
+  box-shadow: 0 8px 24px rgba(0, 255, 200, 0.35);
+}
+body.page-prog .brand__dot { color: #00ffc8; }
+
+body.page-prog .nav-links a[aria-current="page"] {
+  background: rgba(0, 255, 200, 0.12);
+}
+body.page-prog .nav-links a[aria-current="page"]::before { background: #00ffc8; }
+
+body.page-prog .btn--primary {
+  background: #00ffc8;
+  color: #050506;
+  border: 2px solid #00ffc8;
+  box-shadow: 5px 5px 0 #ff3d8b;
+}
+body.page-prog .btn--primary:hover { box-shadow: 7px 7px 0 #ff3d8b; }
+body.page-prog .btn--ghost { border-color: #00ffc8; color: #7dffe8; box-shadow: 4px 4px 0 rgba(0, 255, 200, 0.25); }
+body.page-prog .btn--ghost:hover { border-color: #00ffc8; background: rgba(0, 255, 200, 0.10); }
+
+body.page-prog .card {
+  border: 2px solid rgba(0, 255, 200, 0.35);
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 rgba(0, 255, 200, 0.22);
+}
+body.page-prog .card:hover {
+  border-color: #00ffc8;
+  box-shadow: 8px 8px 0 rgba(0, 255, 200, 0.45);
+}
+body.page-prog .card::after { display: none; }
+
+body.page-prog .tag { border-color: rgba(0, 255, 200, 0.35); color: #7dffe8; }
+body.page-prog .tag--pink { border-color: rgba(255, 61, 139, 0.5); color: var(--pink-2); background: var(--pink-soft); }
+
+body.page-prog .marquee {
+  border-top: 0;
+  border-bottom: 2px solid #00ffc8;
+  background: rgba(0, 255, 200, 0.06);
+}
+body.page-prog .marquee::before {
+  background: repeating-linear-gradient(45deg, #00ffc8 0 12px, #050506 12px 24px);
+}
+body.page-prog .marquee__track span { font-family: "Courier New", Consolas, monospace; color: #7dffe8; }
+body.page-prog .marquee__track b { color: #ff3d8b; }
+
+body.page-prog .dir-card__num { color: #00ffc8; }
+body.page-prog .text-pink { color: #00ffc8; background: none; -webkit-text-fill-color: currentColor; animation: none; }
+
+body.page-prog .window {
+  border-color: rgba(0, 255, 200, 0.35);
+  box-shadow: 6px 6px 0 rgba(0, 255, 200, 0.18), 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+body.page-prog .window__dot:first-child { background: #00ffc8; }
+body.page-prog .c-key { color: #00ffc8; }
+body.page-prog .c-str { color: #ff86bf; }
+
+body.page-prog .hero-decor .decor-star { background: #00ffc8; }
+body.page-prog .hero-decor .decor-star--white { background: #fff; }
+
+body.page-prog .cursor-glow {
+  width: 120px;
+  height: 120px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(45deg, rgba(0, 255, 200, 0.20) 0 3px, transparent 3px 8px);
+}
+
+body.page-prog ::selection { background: #00ffc8; color: #050506; }
+
+/* Игровой HUD-блок */
+.prog-hud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.prog-hud__item {
+  padding: 8px 14px;
+  border: 1px solid rgba(0, 255, 200, 0.4);
+  border-left: 3px solid #00ffc8;
+  background: rgba(0, 255, 200, 0.06);
+  font-family: "Courier New", Consolas, monospace;
+  font-size: 12px;
+  color: #7dffe8;
+  letter-spacing: 0.06em;
+}
+
+/* Сетка «пиксельных» плиток навыков */
+.skill-pixel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.skill-pixel {
+  padding: 16px 14px;
+  border: 2px solid rgba(0, 255, 200, 0.35);
+  background: rgba(10, 14, 12, 0.9);
+  font-family: "Courier New", Consolas, monospace;
+  font-size: 13px;
+  color: #e6fff9;
+  box-shadow: 4px 4px 0 rgba(0, 255, 200, 0.15);
+}
+.skill-pixel span {
+  display: block;
+  margin-bottom: 6px;
+  color: #00ffc8;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}

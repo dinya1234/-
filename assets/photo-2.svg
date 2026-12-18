@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="title">
+  <title id="title">Заглушка: городские здания</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff3d8b" stop-opacity=".55"/><stop offset=".55" stop-color="#1b1b21"/><stop offset="1" stop-color="#08080a"/></linearGradient>
+    <linearGradient id="bld" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24242b"/><stop offset="1" stop-color="#0c0c0f"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#sky)"/>
+  <circle cx="560" cy="300" r="110" fill="#ff86bf" opacity=".85"/>
+  <rect x="40" y="430" width="180" height="570" fill="url(#bld)"/>
+  <rect x="250" y="320" width="210" height="680" fill="url(#bld)"/>
+  <rect x="490" y="500" width="150" height="500" fill="url(#bld)"/>
+  <rect x="665" y="380" width="120" height="620" fill="url(#bld)"/>
+  <g fill="#ff3d8b" opacity=".75">
+    <rect x="75" y="490" width="22" height="34"/><rect x="130" y="490" width="22" height="34"/>
+    <rect x="75" y="570" width="22" height="34"/><rect x="130" y="570" width="22" height="34"/>
+    <rect x="290" y="390" width="24" height="36"/><rect x="355" y="390" width="24" height="36"/><rect x="420" y="390" width="24" height="36"/>
+    <rect x="290" y="480" width="24" height="36"/><rect x="420" y="480" width="24" height="36"/>
+    <rect x="530" y="560" width="22" height="34"/><rect x="590" y="620" width="22" height="34"/>
+    <rect x="700" y="450" width="20" height="32"/><rect x="740" y="530" width="20" height="32"/>
+  </g>
+  <text x="40" y="955" fill="#f6f6f7" font-family="sans-serif" font-size="26" letter-spacing="4" opacity=".55">CITY / 02</text>
+</svg>
