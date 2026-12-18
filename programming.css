@@ -88,6 +88,10 @@
   50% { transform: translate(6px, -12px) rotate(90deg); opacity: 1; }
 }
 
+/* Защита от вылезания контента за экран на телефоне */
+.hero__grid > * { min-width: 0; }
+.page-programming .hero__lead { max-width: 100%; }
+
 /* Консоль-окно */
 .dev-console {
   border: 2px solid var(--dev-line);
@@ -95,11 +99,14 @@
   background: var(--dev-panel);
   box-shadow: 8px 8px 0 rgba(77, 227, 255, 0.2);
   overflow: hidden;
+  min-width: 0;
+  max-width: 100%;
 }
 .dev-console__bar {
   display: flex;
   align-items: center;
   gap: 6px;
+  min-width: 0;
   padding: 10px 14px;
   border-bottom: 2px solid var(--dev-line);
   background: rgba(77, 227, 255, 0.06);
@@ -113,15 +120,18 @@
 .dev-console__dot:first-child { background: var(--pink); border-color: var(--pink); }
 .dev-console__title {
   margin-left: 10px;
+  min-width: 0;
   color: var(--dev-green);
   font-family: "Press Start 2P", monospace;
   font-size: 10px;
   letter-spacing: 0.06em;
+  overflow-wrap: anywhere;
 }
-.dev-console__body { padding: 18px 18px 20px; }
+.dev-console__body { padding: 18px 18px 20px; min-width: 0; }
 .dev-console__code {
   margin: 0 0 18px;
   padding: 0;
+  max-width: 100%;
   overflow-x: auto;
   font-family: "JetBrains Mono", ui-monospace, monospace;
   font-size: 13px;
@@ -294,6 +304,12 @@
   .page-programming .hero__title--dev { font-size: clamp(18px, 5vw, 28px); }
   .dev-photo-grid { grid-template-columns: 1fr; }
   .dev-github-row { grid-template-columns: 1fr; }
+  .dev-console__bar { padding: 9px 10px; }
+  .dev-console__title { margin-left: 4px; font-size: 8px; }
+  .dev-console__body { padding: 14px 12px 16px; }
+  .dev-console__code { font-size: 11px; }
+  .dev-hud-row { grid-template-columns: 38px minmax(0, 1fr) auto; gap: 6px; }
+  .dev-hud-text { font-size: 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
